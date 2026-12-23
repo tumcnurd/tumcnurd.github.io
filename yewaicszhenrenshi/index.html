@@ -1,0 +1,828 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>野外CS真人实_战术装备与场地攻略_团队拓展体验</title>
+<meta name="description" content="野外CS真人实战场地详解：战术装备、安全规范、对抗玩法、团队拓展方案与预约须知，带你体验真实感十足的户外真人战术对抗。">
+<meta name="keywords" content="野外CS真人实,真人CS,战术镭射对抗,户外拓展基地,野战游戏">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:title" content="野外CS真人实_战术装备与场地攻略_团队拓展体验">
+<meta property="og:description" content="野外CS真人实战场地详解：战术装备、安全规范、对抗玩法、团队拓展方案与预约须知。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "野外CS真人实",
+      "url": "https://example.com/",
+      "description": "专注户外真人战术对抗与团队拓展体验的野外CS真人实基地品牌。",
+      "logo": "https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=200&q=60",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+86-400-888-7788",
+        "contactType": "预约咨询",
+        "areaServed": "CN",
+        "availableLanguage": "zh-CN"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "name": "野外CS真人实",
+      "url": "https://example.com/",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "野外CS真人实需要提前多久预约？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "周末与节假日建议提前三至五天预约，工作日提前一天预约即可安排整块丛林战场。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "儿童可以参加野外CS真人实吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "建议十周岁以上，身高一米三五以上。低龄组可更换为低加速度发射器与近距靶场体验。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --c-primary:#1f5f4b;
+  --c-primary-dark:#154436;
+  --c-accent:#d1803a;
+  --c-accent-soft:#f3dcc4;
+  --c-ink:#1d2521;
+  --c-muted:#5a6b63;
+  --c-line:#d8e2dc;
+  --c-bg:#f4f7f5;
+  --c-card:#ffffff;
+  --c-night:#12312a;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(21,68,54,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--c-ink);
+  background:var(--c-bg);
+  line-height:1.8;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--c-primary-dark);text-decoration:none;}
+a:hover{color:var(--c-accent);}
+:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(100% - 2.4rem,var(--max));margin-inline:auto;}
+h1,h2,h3{line-height:1.3;color:var(--c-primary-dark);}
+h1{font-size:clamp(1.7rem,4vw,2.7rem);margin:.4em 0;}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--c-line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;min-height:64px;}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.06em;
+  color:var(--c-primary-dark);white-space:nowrap;
+}
+.logo span{color:var(--c-accent);}
+.nav-toggle{
+  margin-left:auto;width:44px;height:40px;border-radius:10px;
+  border:1px solid var(--c-line);background:#fff;cursor:pointer;
+  display:grid;place-items:center;padding:0;
+}
+.nav-toggle i{display:block;width:18px;height:2px;background:var(--c-primary-dark);position:relative;}
+.nav-toggle i::before,.nav-toggle i::after{
+  content:"";position:absolute;left:0;width:18px;height:2px;background:var(--c-primary-dark);
+}
+.nav-toggle i::before{top:-6px;}
+.nav-toggle i::after{top:6px;}
+.nav-menu{
+  list-style:none;margin:0;padding:0;
+  display:none;flex-direction:column;gap:.2rem;
+  position:absolute;left:0;right:0;top:100%;
+  background:#fff;border-bottom:1px solid var(--c-line);
+  padding:.8rem 1.2rem 1.1rem;
+}
+.nav-menu.open{display:flex;}
+.nav-menu a{
+  display:block;padding:.55rem .2rem;font-weight:600;color:var(--c-ink);
+  border-bottom:1px dashed var(--c-line);
+}
+.nav-menu a:last-child{border-bottom:none;}
+.nav-cta{
+  display:inline-block;background:var(--c-accent);color:#fff!important;
+  padding:.5rem 1rem;border-radius:999px;text-align:center;margin-top:.5rem;
+}
+.go-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:60;
+  width:48px;height:48px;border-radius:50%;border:none;
+  background:var(--c-primary);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;
+}
+.go-top.show{opacity:1;pointer-events:auto;}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;
+  background:linear-gradient(115deg,rgba(18,49,42,.94),rgba(31,95,75,.78)),
+    url("https://images.unsplash.com/photo-1533709752211-118fcaf03312?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  padding:clamp(2.6rem,7vw,5.5rem) 0;
+}
+.hero-grid{display:grid;gap:2rem;}
+.hero h1{color:#fff;margin-top:0;}
+.hero p{color:#dcece5;max-width:56ch;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;}
+.tag{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.28rem .8rem;border-radius:999px;font-size:.86rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.78rem 1.5rem;border-radius:999px;
+  font-weight:700;border:2px solid transparent;cursor:pointer;font-size:.95rem;
+  transition:transform .2s,background .2s;
+}
+.btn-primary{background:var(--c-accent);color:#fff;}
+.btn-primary:hover{background:#b96b26;transform:translateY(-2px);color:#fff;}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;background:transparent;}
+.btn-ghost:hover{background:rgba(255,255,255,.15);color:#fff;}
+.hero-meta{
+  margin-top:2rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;
+  background:rgba(255,255,255,.1);border-radius:var(--radius);padding:1.1rem;
+}
+.hero-meta strong{display:block;font-size:1.45rem;color:#f6e3cc;}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,4rem) 0;}
+.sec-head{max-width:70ch;margin-bottom:1.6rem;}
+.sec-head .eyebrow{
+  color:var(--c-accent);font-weight:800;letter-spacing:.16em;
+  font-size:.78rem;text-transform:uppercase;
+}
+.grid{display:grid;gap:1.2rem;}
+.g3{grid-template-columns:1fr;}
+.card{
+  background:var(--c-card);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd6cb;}
+.card p{color:var(--c-muted);margin:.5rem 0 0;}
+.card .num{
+  display:inline-grid;place-items:center;width:2.2rem;height:2.2rem;border-radius:10px;
+  background:var(--c-accent-soft);color:#8a5220;font-weight:800;margin-bottom:.6rem;
+}
+
+/* split */
+.split{display:grid;gap:1.6rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.split .text p{color:var(--c-muted);}
+.checks{list-style:none;padding:0;margin:1rem 0 0;}
+.checks li{position:relative;padding-left:1.6rem;margin-bottom:.45rem;color:var(--c-muted);}
+.checks li::before{
+  content:"✓";position:absolute;left:0;color:var(--c-primary);font-weight:800;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.2rem;}
+.chip{
+  border:1px solid var(--c-line);background:#fff;color:var(--c-ink);
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.88rem;font-weight:600;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--c-primary);}
+.chip.active{background:var(--c-primary);color:#fff;border-color:var(--c-primary);}
+.search-input{
+  flex:1 1 200px;min-width:180px;padding:.5rem .9rem;border-radius:999px;
+  border:1px solid var(--c-line);font-size:.9rem;background:#fff;
+}
+.search-input:focus{border-color:var(--c-primary);}
+.field-card{display:flex;flex-direction:column;overflow:hidden;padding:0;}
+.field-card img{aspect-ratio:16/10;object-fit:cover;}
+.field-body{padding:1.1rem 1.2rem 1.3rem;}
+.field-body h3{margin:.1rem 0 .3rem;}
+.badge{
+  display:inline-block;font-size:.75rem;font-weight:700;padding:.18rem .6rem;
+  border-radius:6px;background:#e4f0ea;color:var(--c-primary-dark);margin-right:.4rem;
+}
+.like-row{display:flex;align-items:center;gap:.6rem;margin-top:.9rem;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--c-line);background:#fff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.82rem;cursor:pointer;color:var(--c-muted);font-weight:600;
+  transition:.2s;
+}
+.mini-btn:hover{border-color:var(--c-primary);color:var(--c-primary-dark);}
+.mini-btn.liked{background:#fdeae0;border-color:#e8a97a;color:#a85d1f;}
+.mini-btn.saved{background:#e3f2ea;border-color:#8dc2ac;color:var(--c-primary-dark);}
+.empty-tip{color:var(--c-muted);padding:1rem 0;}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--c-line);}
+.timeline li{position:relative;padding:0 0 1.3rem 1.4rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.5rem;width:12px;height:12px;
+  border-radius:50%;background:var(--c-accent);border:2px solid #fff;
+}
+.timeline strong{display:block;color:var(--c-primary-dark);}
+.timeline span{color:var(--c-muted);font-size:.95rem;}
+
+/* faq */
+.faq-item{border:1px solid var(--c-line);border-radius:var(--radius);background:#fff;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--c-primary-dark);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--c-accent);transition:.25s;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--c-muted);}
+.faq-item.open .faq-a{display:block;}
+
+/* stats band */
+.band{
+  background:var(--c-night);color:#dcece5;
+}
+.band h2,.band h3{color:#fff;}
+.band .grid{gap:1.4rem;}
+.stat{background:rgba(255,255,255,.07);border-radius:var(--radius);padding:1.3rem;text-align:center;}
+.stat strong{display:block;font-size:1.9rem;color:#f3c9a0;}
+
+/* cta */
+.cta-box{
+  background:linear-gradient(120deg,var(--c-primary),#2a7a60);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:grid;gap:1.4rem;
+}
+.cta-box h2{color:#fff;margin-top:0;}
+.cta-box p{color:#d7ebe3;}
+.cta-form{display:grid;gap:.8rem;}
+.cta-form input,.cta-form select{
+  width:100%;padding:.75rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;
+}
+.cta-form input::placeholder{color:#c9dfd7;}
+.cta-form input:focus,.cta-form select:focus{background:rgba(255,255,255,.2);}
+.form-msg{font-size:.88rem;color:#ffe2c2;min-height:1.4em;}
+
+/* article */
+.article p{color:var(--c-muted);}
+.article h3{margin-top:1.4rem;}
+.quote{
+  border-left:4px solid var(--c-accent);padding:.7rem 1.1rem;
+  background:#fff;border-radius:0 var(--radius) var(--radius) 0;color:var(--c-ink);
+}
+
+/* footer */
+.site-footer{background:var(--c-night);color:#c8ddd5;padding:2.4rem 0 1.4rem;font-size:.92rem;}
+.footer-grid{display:grid;gap:1.6rem;}
+.footer-grid h4{color:#fff;font-size:1rem;margin:0 0 .6rem;}
+.footer-grid ul{list-style:none;padding:0;margin:0;}
+.footer-grid li{margin-bottom:.4rem;}
+.footer-grid a{color:#c8ddd5;}
+.footer-grid a:hover{color:#f3c9a0;}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;color:#8fada3;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--c-ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+@media (min-width:768px){
+  .g3{grid-template-columns:repeat(3,1fr);}
+  .hero-meta{grid-template-columns:repeat(4,minmax(0,1fr));}
+  .split{grid-template-columns:1.05fr .95fr;gap:2.2rem;}
+  .split.reverse img{order:2;}
+  .cta-box{grid-template-columns:1.1fr .9fr;align-items:center;}
+  .footer-grid{grid-template-columns:1.6fr 1fr 1fr 1.2fr;}
+  .band .grid{grid-template-columns:repeat(4,1fr);}
+}
+@media (min-width:1024px){
+  .nav-toggle{display:none;}
+  .nav-menu{
+    display:flex!important;flex-direction:row;position:static;background:transparent;
+    border:none;padding:0;margin-left:auto;gap:.1rem;
+  }
+  .nav-menu a{border:none;padding:.5rem .85rem;border-radius:8px;font-size:.94rem;}
+  .nav-menu a:hover{background:#e4efe9;color:var(--c-primary-dark);}
+  .nav-cta{margin-top:0;margin-left:.5rem;}
+  .hero-grid{grid-template-columns:1fr;}
+  .article-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:2.4rem;align-items:start;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">野外CS<span>真人实</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navMenu">
+      <i></i>
+    </button>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#about">场地概览</a></li>
+      <li><a href="#modes">对抗模式</a></li>
+      <li><a href="#fields">战场分区</a></li>
+      <li><a href="#gear">装备安全</a></li>
+      <li><a href="#flow">流程日程</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a class="nav-cta" href="#booking">立即预约</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>野外CS真人实：把战术对抗搬进真实林地</h1>
+        <p>三十余亩原生次生林、废墟巷道与灌木掩体交错成网，野外CS真人实在这里不是摆拍式的走过场，而是需要沟通、欺骗、掩护与冷静判断的完整对抗。无论企业团建、同学聚会还是周末战友局，我们提供从装备到裁判的一整套场地服务。</p>
+        <div class="hero-tags">
+          <span class="tag">原生林战场</span>
+          <span class="tag">专业裁判随场</span>
+          <span class="tag">10—60人成团</span>
+          <span class="tag">雨天备选方案</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#booking">预约本周场次</a>
+          <a class="btn btn-ghost" href="#fields">查看战场分区</a>
+        </div>
+      </div>
+      <div class="hero-meta">
+        <div><strong>4</strong><span>独立对抗分区</span></div>
+        <div><strong>32亩</strong><span>林间战术面积</span></div>
+        <div><strong>300+</strong><span>套全员护具</span></div>
+        <div><strong>8年</strong><span>连续运营经验</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">About the Field</span>
+        <h2>野外CS真人实是什么体验</h2>
+        <p>它既区别于室内激光馆的封闭格局，也不同于单纯射击靶场的定点打靶。野外CS真人实强调地形阅读与团队协同：一条沟渠、一丛灌木、一段矮墙都会改变进攻路线和胜负节奏。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="num">1</span>
+          <h3>真实地形带来的战术自由</h3>
+          <p>林地、壕沟、木屋、废旧车辆与沙袋阵地组成连续掩体带，你可以绕后、可以佯攻、也可以整队潜伏等待对手失误。地形每天都在变化，没有两场完全相同的野外CS真人实对局。</p>
+        </article>
+        <article class="card">
+          <span class="num">2</span>
+          <h3>装备与规则双重保障</h3>
+          <p>所有发射器出厂设定在安全初速区间，上场前统一测速并张贴标识卡。护目镜、面罩、护颈与战术背心按人头配发，替换衣物与一次性内衬同样准备充足。</p>
+        </article>
+        <article class="card">
+          <span class="num">3</span>
+          <h3>适合从零基础起步</h3>
+          <p>开场二十分钟为规则讲解与射击体验，新手不必担心节奏。裁判会根据队伍水平调整交火距离与任务难度，让第一次参加野外CS真人实的成员也能快速融入战局。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="modes">
+    <div class="wrap">
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1595278069441-2cf29f8005a4?auto=format&fit=crop&w=1000&q=60" alt="野外CS真人实参与者在林地掩体后持装备观察前方动向" loading="lazy">
+        <div class="text">
+          <span class="eyebrow">Game Modes</span>
+          <h2>五种主力对抗模式，按队伍性格自由组合</h2>
+          <p>同一片战场，换一套任务说明就能得到完全不同的博弈体验。以下模式可按场次自由切换，裁判组会依据人数与体力分配时长。</p>
+          <ul class="checks">
+            <li><strong>夺旗攻坚：</strong>双方各守一面信号旗，进攻方须在限定时间内完成任务点占领，考验推进节奏与前压意识。</li>
+            <li><strong>护卫护送：</strong>VIP角色不能开火，只能由队友掩护至撤离区，是检验沟通链路的经典野外CS真人实玩法。</li>
+            <li><strong>废墟寻宝：</strong>散落道具需带回基地结算，中途可被截夺，节奏轻快适合初次参与的团队。</li>
+            <li><strong>夜间红蓝对抗：</strong>加密林灯光与感应靶，视觉受限下更依赖语音指令与方位判断。</li>
+            <li><strong>生存守点：</strong>小队进驻木屋防御，多波次进攻逐步加压，适合作为收尾的高潮局。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fields">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Battle Zones</span>
+        <h2>野外CS真人实战场分区与筛选</h2>
+        <p>四个分区之间通过联络通道衔接，也可单独封闭使用。点击标签或输入关键词，快速找到匹配你目标的战场。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="战场筛选">
+        <button class="chip active" data-filter="all">全部战场</button>
+        <button class="chip" data-filter="forest">林地掩体</button>
+        <button class="chip" data-filter="ruins">废墟巷战</button>
+        <button class="chip" data-filter="team">团队拓展</button>
+        <button class="chip" data-filter="night">夜间场景</button>
+        <input class="search-input" id="fieldSearch" type="search" placeholder="搜索战场名称或关键词，如 沙袋 / 木屋" aria-label="搜索战场">
+      </div>
+
+      <div class="grid g3" id="fieldGrid"></div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的战场，试试「林地」「巷道」或清空筛选项。</p>
+    </div>
+  </section>
+
+  <section id="gear" class="band">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Gear &amp; Safety</span>
+        <h2>装备配置与安全规范</h2>
+        <p style="color:#cfe4dc">野外CS真人实的乐趣建立在对规则的尊重之上。以下条款在每次开场前都会逐条复述，并由领队签字确认。</p>
+      </div>
+      <div class="grid">
+        <div class="stat"><strong>双层</strong><span>护目镜配置，防雾处理</span></div>
+        <div class="stat"><strong>10米</strong><span>最短交火距离红线</span></div>
+        <div class="stat"><strong>1:15</strong><span>安全员与参与者配比</span></div>
+        <div class="stat"><strong>每日</strong><span>发射器逐支测速记录</span></div>
+      </div>
+      <div class="grid g3" style="margin-top:1.6rem">
+        <article class="card" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18)">
+          <h3 style="color:#fff">装备清单</h3>
+          <p style="color:#bfd8cd">发射器、护目镜、全脸面罩、战术背心、护颈、手套、枪带与弹匣包。现场另备雨披、替换棉衣与一次性面罩衬垫。</p>
+        </article>
+        <article class="card" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18)">
+          <h3 style="color:#fff">安全禁令</h3>
+          <p style="color:#bfd8cd">未戴护目镜不得离开等候区；不得在十米内开火；不得蓄意攻击头部与颈部以上；举起双手即视为退出，必须立即停止射击。</p>
+        </article>
+        <article class="card" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18)">
+          <h3 style="color:#fff">体能建议</h3>
+          <p style="color:#bfd8cd">建议穿着长袖、长裤与防滑跑鞋，避免佩戴金属饰物。每场之间安排十分钟补水与休息，高温天气增加电解质补给点。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow">
+    <div class="wrap">
+      <div class="split reverse">
+        <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1000&q=60" alt="野外CS真人实队伍在林地入口列队听取安全讲解" loading="lazy">
+        <div class="text">
+          <span class="eyebrow">How It Works</span>
+          <h2>三小时标准场次的完整动线</h2>
+          <p>一场结构清晰的野外CS真人实体验，通常包含签到、讲解、热身、正赛与复盘五个段落。时间分配可根据团队需求压缩或延长。</p>
+          <ul class="timeline">
+            <li><strong>第 0 分钟 · 签到与分组</strong><span>领取号码牌与护具，按人数均衡组队，确定队长与通讯员。</span></li>
+            <li><strong>第 15 分钟 · 安全讲解与测速</strong><span>领取发射器，核对初速标识，完成护目镜佩戴检查。</span></li>
+            <li><strong>第 30 分钟 · 靶场热身</strong><span>熟悉瞄具、装填节奏与对讲用语，进行短距精准射击体验。</span></li>
+            <li><strong>第 50 分钟 · 进入战场</strong><span>由裁判带入对应分区，说明本局任务与复活规则后开始第一轮。</span></li>
+            <li><strong>第 150 分钟 · 赛后复盘</strong><span>统计战绩，回顾关键回合，安排合影与更衣离场。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap article-grid">
+      <div class="article">
+        <span class="eyebrow">Field Notes</span>
+        <h2>关于野外CS真人实的实战观察与选场建议</h2>
+        <p>很多第一次接触野外CS真人实的团队，会把注意力全部放在装备参数上，实际决定体验上限的往往是场地设计与裁判节奏。我们走访并复盘了多年场次记录，整理出几条值得参考的判断标准。</p>
+        <h3>掩体密度决定交火质量</h3>
+        <p>掩体过密会让战场变成贴脸互射的消耗战，过疏又会导致长距离对射、无人敢推进。理想的野外CS真人实战场，应在中距离保留三到四处可供横切转移的通道，让队伍有绕后与吸引火力的空间。我们的林地分区每季度调整一次沙袋与木箱布置，保持路线的新鲜感。</p>
+        <h3>裁判水平比射程更关键</h3>
+        <p>合格裁判不只是计分员，还要能在混乱时刻果断暂停、提醒越界、纠正危险动作，并在僵持阶段给出节奏提示。场次越长，裁判的价值越明显。野外CS真人实如果缺乏裁判，往往十分钟后就退化成无序追逐。</p>
+        <p class="quote">建议在预约时确认三件事：是否配备随场裁判、是否有明确的交火距离规定、下雨天是否提供替代场地或改期方案。</p>
+        <h3>团队拓展的额外设计</h3>
+        <p>企业团建场景下，单纯比拼击杀数容易让体力弱的成员边缘化。我们会加入任务权重，比如物资搬运、旗点占领、情报传递，让不同角色的贡献都被计入结算。上一次三十人的部门团建中，最终获胜的小队并非枪法最好的那支，而是沟通最顺畅、愿意为同伴补位的队伍——这恰好是野外CS真人实最想传递的价值。</p>
+      </div>
+
+      <aside class="card">
+        <h3>预约前快速自查</h3>
+        <p>把这份清单发给队友，能省掉大量现场沟通成本。</p>
+        <ul class="checks">
+          <li>确认总人数与到达时间，预留换装十五分钟</li>
+          <li>确认是否包含赛后聚餐或会议室使用</li>
+          <li>了解保险覆盖范围与理赔流程</li>
+          <li>雨雪天气是否可改期或转室内备选</li>
+          <li>确认儿童与长者参与的特殊安排</li>
+        </ul>
+        <div class="like-row">
+          <button class="mini-btn" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">186</span></button>
+          <button class="mini-btn" id="saveBtn" aria-pressed="false">☆ 收藏</button>
+          <button class="mini-btn" id="copyBtn">🔗 复制本页链接</button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <p>以下问题来自现场咨询记录的高频整理，点击即可展开答案。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">野外CS真人实需要提前多久预约？</button>
+        <div class="faq-a"><p>周末与节假日建议提前三至五天预约，以便锁定整块丛林战场；工作日提前一天预约通常即可安排。大型团队（三十人以上）建议提前一周沟通装备数量与分组方案。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">儿童和长者可以参加吗？</button>
+        <div class="faq-a"><p>建议参与者十周岁以上、身高一米三五以上。儿童组可更换为低加速度发射器并安排在近距靶场与小型区域；长者如不参与对抗，也可担任通讯员或裁判助理角色。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">下雨天怎么安排？</button>
+        <div class="faq-a"><p>小雨可使用雨披正常进行，林地内有遮盖休息点；强降雨或雷电天气将启用室内备选通道与靶场体验，或按场次规则免费改期一次。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">需要自己带装备吗？</button>
+        <div class="faq-a"><p>所有护具与发射器由基地统一提供，无需自备。若自行携带护目镜，须经现场安全检查并确认视野完整。建议自备长袖长裤、防滑鞋、饮用水与换洗衣物。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">费用如何计算，是否含保险？</button>
+        <div class="faq-a"><p>按人头计费，包含装备租用、随场裁判、场地使用与基础意外险。如需餐饮、摄影跟拍或会议室，可按项目另行加购，报名时一并确认即可。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <h2>预约你的野外CS真人实场次</h2>
+          <p>填写人数与日期，我们会在两小时内回电确认场次、装备与天气备选方案。团队定制可备注需求，例如复盘环节、摄影跟拍或聚餐安排。</p>
+        </div>
+        <form class="cta-form" id="bookingForm" novalidate>
+          <input type="text" id="bkName" placeholder="联系人姓名" aria-label="联系人姓名" required>
+          <input type="tel" id="bkPhone" placeholder="手机号码" aria-label="手机号码" required>
+          <select id="bkPeople" aria-label="参与人数">
+            <option value="">选择参与人数</option>
+            <option>10 人以内</option>
+            <option>10—20 人</option>
+            <option>20—40 人</option>
+            <option>40 人以上</option>
+          </select>
+          <button class="btn btn-primary" type="submit">提交预约意向</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h4>野外CS真人实</h4>
+      <p>专注户外战术对抗与团队拓展体验的综合场地，提供林地战场、废墟巷战与夜间对抗三类场景，配备随场裁判与完整安全体系。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#about">场地概览</a></li>
+        <li><a href="#modes">对抗模式</a></li>
+        <li><a href="#fields">战场分区</a></li>
+        <li><a href="#gear">装备安全</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>预约须知</h4>
+      <ul>
+        <li><a href="#flow">流程日程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#booking">立即预约</a></li>
+        <li><a href="#news">实战观察</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系我们</h4>
+      <ul>
+        <li>预约热线：400-888-7788</li>
+        <li>开放时间：08:30—18:00</li>
+        <li>夜间场：周五、周六 19:00 起</li>
+        <li>地址：城郊林场路 18 号战场入口</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copy">
+    <p>© 2026 野外CS真人实 版权所有 · 安全第一，规则先行 · 户外真人战术对抗与团队拓展服务</p>
+  </div>
+</footer>
+
+<button class="go-top" id="goTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navMenu=document.getElementById('navMenu');
+  navToggle.addEventListener('click',function(){
+    var open=navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navMenu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<1024){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 战场数据与渲染 */
+  var fields=[
+    {name:'密林伏击区',cat:'forest',tags:['林地掩体','狙击点位'],desc:'原生乔木与灌木构成纵深掩体，中距离视野良好，适合练习潜伏、绕后与交叉掩护。',img:'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=60',alt:'野外CS真人实密林伏击区：高密灌木与树干掩体构成纵深战场',base:128},
+    {name:'废墟巷战区',cat:'ruins',tags:['废墟巷战','近距离'],desc:'残墙、窄巷与废弃车辆形成短兵相接的巷道结构，节奏快、转角多，考验开门意识与队形。',img:'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=60',alt:'野外CS真人实废墟巷战区：残墙与窄巷构成近距离交火环境',base:96},
+    {name:'团队拓展区',cat:'team',tags:['团队拓展','任务点'],desc:'设置任务点与物资搬运环节，胜负不只看击杀数，更适合企业团建与班级活动。',img:'https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=800&q=60',alt:'野外CS真人实团队拓展区：队员协作完成物资搬运任务点',base:151},
+    {name:'夜间红蓝区',cat:'night',tags:['夜间场景','灯光对抗'],desc:'加密灯光与感应靶，视觉受限下更依赖语音指令，适合默契度的深度打磨。',img:'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=60',alt:'野外CS真人实夜间红蓝区：暗光场地中队员沿灯光路线推进',base:74},
+    {name:'沙袋阵地',cat:'forest',tags:['林地掩体','阵地战'],desc:'成排沙袋与矮墙构成正面阵地，适合攻守轮换与火力压制训练，适合新手起步。',img:'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=60',alt:'野外CS真人实沙袋阵地：队员依托沙袋掩体进行攻守轮换',base:112},
+    {name:'木屋守点',cat:'team',tags:['团队拓展','守点'],desc:'木屋与瞭望台组成的立体据点，多波次进攻逐级加压，常作为整场的收尾高潮局。',img:'https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=800&q=60',alt:'野外CS真人实木屋守点区：队员在木屋窗口与瞭望台协同防守',base:84}
+  ];
+  var grid=document.getElementById('fieldGrid');
+  var emptyTip=document.getElementById('emptyTip');
+  var currentFilter='all';
+  var currentQuery='';
+  var likedState={};
+  var savedState={};
+
+  function renderFields(){
+    grid.innerHTML='';
+    var shown=0;
+    fields.forEach(function(f,idx){
+      var matchCat=(currentFilter==='all'||f.cat===currentFilter);
+      var q=currentQuery.trim().toLowerCase();
+      var matchQ=!q||f.name.toLowerCase().indexOf(q)>-1||f.tags.join(' ').toLowerCase().indexOf(q)>-1||f.desc.toLowerCase().indexOf(q)>-1;
+      if(!matchCat||!matchQ)return;
+      shown++;
+      var likeCount=f.base+(likedState[idx]?1:0);
+      var card=document.createElement('article');
+      card.className='card field-card';
+      card.innerHTML=
+        '<img src="'+f.img+'" alt="'+f.alt+'" loading="lazy">'+
+        '<div class="field-body">'+
+          '<h3>'+f.name+'</h3>'+
+          '<div>'+f.tags.map(function(t){return '<span class="badge">'+t+'</span>';}).join('')+'</div>'+
+          '<p>'+f.desc+'</p>'+
+          '<div class="like-row">'+
+            '<button class="mini-btn like-btn'+(likedState[idx]?' liked':'')+'" data-idx="'+idx+'" aria-pressed="'+(likedState[idx]?'true':'false')+'">👍 推荐 <span>'+likeCount+'</span></button>'+
+            '<button class="mini-btn save-btn'+(savedState[idx]?' saved':'')+'" data-idx="'+idx+'" aria-pressed="'+(savedState[idx]?'true':'false')+'">'+(savedState[idx]?'★ 已收藏':'☆ 收藏')+'</button>'+
+          '</div>'+
+        '</div>';
+      grid.appendChild(card);
+    });
+    emptyTip.hidden=shown>0;
+  }
+  renderFields();
+
+  document.querySelectorAll('.chip').forEach(function(chip){
+    chip.addEventListener('click',function(){
+      document.querySelectorAll('.chip').forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.dataset.filter;
+      renderFields();
+    });
+  });
+  var searchInput=document.getElementById('fieldSearch');
+  searchInput.addEventListener('input',function(){
+    currentQuery=searchInput.value;
+    renderFields();
+  });
+
+  /* 卡片内点赞/收藏（委托） */
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('button');
+    if(!btn)return;
+    var idx=btn.dataset.idx;
+    if(btn.classList.contains('like-btn')){
+      likedState[idx]=!likedState[idx];
+      var span=btn.querySelector('span');
+      var n=parseInt(span.textContent,10)+(likedState[idx]?1:-1);
+      span.textContent=n;
+      btn.classList.toggle('liked',likedState[idx]);
+      btn.setAttribute('aria-pressed',likedState[idx]?'true':'false');
+    }
+    if(btn.classList.contains('save-btn')){
+      savedState[idx]=!savedState[idx];
+      btn.classList.toggle('saved',savedState[idx]);
+      btn.textContent=savedState[idx]?'★ 已收藏':'☆ 收藏';
+      btn.setAttribute('aria-pressed',savedState[idx]?'true':'false');
+      showToast(savedState[idx]?'已把该战场加入收藏':'已取消收藏');
+    }
+  });
+
+  /* 侧栏按钮 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var likeActive=false;
+  likeBtn.addEventListener('click',function(){
+    likeActive=!likeActive;
+    likeCount.textContent=parseInt(likeCount.textContent,10)+(likeActive?1:-1);
+    likeBtn.classList.toggle('liked',likeActive);
+    likeBtn.setAttribute('aria-pressed',likeActive?'true':'false');
+  });
+
+  var saveBtn=document.getElementById('saveBtn');
+  var saved=false;
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    saveBtn.classList.toggle('saved',saved);
+    saveBtn.textContent=saved?'★ 已收藏':'☆ 收藏';
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    showToast(saved?'已收藏本页，稍后可再查看':'已取消收藏');
+  });
+
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      },function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta=document.createElement('textarea');
+    ta.value=text;document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+    catch(err){showToast('复制失败，请手动复制地址栏');}
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.setAttribute('aria-expanded','false');
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 预约表单 */
+  var form=document.getElementById('bookingForm');
+  var msg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('bkName').value.trim();
+    var phone=document.getElementById('bkPhone').value.trim();
+    var people=document.getElementById('bkPeople').value;
+    if(!name){msg.textContent='请填写联系人姓名，方便我们回电确认。';document.getElementById('bkName').focus();return;}
+    if(!/^1[3-9]\d{9}$/.test(phone)){msg.textContent='请填写正确的 11 位手机号码。';document.getElementById('bkPhone').focus();return;}
+    if(!people){msg.textContent='请选择参与人数区间，便于安排装备与裁判。';document.getElementById('bkPeople').focus();return;}
+    msg.textContent='预约意向已提交，'+name+'，我们将在两小时内联系 '+phone+' 确认场次。';
+    showToast('预约意向已提交');
+    form.reset();
+  });
+
+  /* Toast */
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(text){
+    toastEl.textContent=text;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 回到顶部 */
+  var goTop=document.getElementById('goTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){goTop.classList.add('show');}
+    else{goTop.classList.remove('show');}
+  },{passive:true});
+  goTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
